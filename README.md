@@ -20,7 +20,7 @@
 - **Арсенал и Таро:** выдача, прокачка и удаление 194 видов оружия и пассивок + активация 20 карт Таро Императора и Арканов прямо в забеге с русским поиском (`ё = е`), фильтрами `40K / AoS`, сборкой готовой эволюции в 1 клик и расширением слотов оружия (`6 -> 12`).
 - **Поле боя:** 7 боевых режимов (`Alt+1..7`) с полным сбросом (`Alt+0`), вызов сундука эволюции, повышение уровня, сбор всего опыта и монет на карте, запуск Экстерминатуса и Злой Луны.
 - **Мета-прогресс:** +100 000 золота, по 99 рероллов/пропусков/изгнаний, открытие 51 героя, 16 арен, 20 карт Таро и 169 баночек с краской Citadel без тронутых достижений.
-- В комплект также входят таблица `WarhammerSurvivors_RU_v1.0.CT` (5 обратимых скриптов для Cheat Engine) и стартовое сохранение `SaveData` (600 000 золота, 51 герой, 16 арен, 20 Таро, 169 красок Citadel, 0 достижений).
+- В комплект также входят таблица `WarhammerSurvivors_RU_v1.1.CT` (6 обратимых скриптов для Cheat Engine, включая магнит лута и монет x5) и стартовое сохранение `SaveData` (600 000 золота, 51 герой, 16 арен, 20 Таро, 169 красок Citadel, 0 достижений).
 
 ## Скриншоты из игры
 
@@ -28,7 +28,7 @@
 | :---: | :---: |
 | ![Эволюции и ДПС в бою](docs/screenshots/mod_01_live_dps_40k.png) | ![Арсенал и Таро на русском](docs/screenshots/mod_02_arsenal_tarot.png) |
 
-| Поле боя и Прогресс | Таблица Cheat Engine (5 скриптов) |
+| Поле боя и Прогресс | Таблица Cheat Engine (6 скриптов) |
 | :---: | :---: |
 | ![Поле боя и Прогресс](docs/screenshots/mod_03_battlefield_meta.png) | ![Таблица Cheat Engine](docs/screenshots/ce_live.png) |
 
@@ -50,7 +50,7 @@
 
 ### Таблица .CT и стартовое сохранение
 
-- **Таблица Cheat Engine:** открой `WarhammerSurvivors_RU_v1.0.CT` в Cheat Engine 7.5+, выбери процесс `WarhammerSurvivors.exe` и включай нужные строки по одной.
+- **Таблица Cheat Engine:** открой `WarhammerSurvivors_RU_v1.1.CT` в Cheat Engine 7.5+, выбери процесс `WarhammerSurvivors.exe` и включай нужные строки по одной (опыт x3, золото x3, скорость героя x1.5, ослабление и замедление врагов, магнит лута и монет x5).
 - **Стартовое сохранение:** сделай копию своего `SaveData` и замени файл в `<Steam>\userdata\<ID>\3669620\remote\` (Steam) или `%LOCALAPPDATA%\GOG.com\Galaxy\Applications\59520636985326232\Storage\Shared\Files\` (GOG Galaxy).
 
 ### Удаление
@@ -63,7 +63,7 @@
 | :--- | :---: | :--- |
 | `WarhammerSurvivors-Helper-Lite-RU-v1.0.zip` | 2 / 67 | [Открыть](https://www.virustotal.com/gui/file/5c3d118232cee2183797214de1d43704aaff591e235ba87787806f7d4b4a59a6) |
 | `WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip` | 3 / 65 | [Открыть](https://www.virustotal.com/gui/file/4bb8788dd5cd670d732c6084cfed183aea2e5ee406671a69dbc3e8d8bbf72100) |
-| `WarhammerSurvivors-CheatTable-RU-v1.0.zip` | 0 / 64 | [Открыть](https://www.virustotal.com/gui/file/369e9347d76fc9b287362740b8b6d71a4e462a38a58b3da4a1501b79cb09d0fe) |
+| `WarhammerSurvivors-CheatTable-RU-v1.1.zip` | 0 / 63 | [Открыть](https://www.virustotal.com/gui/file/ed00801303c4a4f797fe5ca80c6708e6813a3b0245dbf87263887554ca73c18a) |
 | `WarhammerSurvivors-StarterSave-RU-v1.0.zip` | 0 / 63 | [Открыть](https://www.virustotal.com/gui/file/84299961601ad6f7a989508d0b13b4bf9980c72929e1818ca3b6f3b3397a3b05) |
 
 ## Ссылки
