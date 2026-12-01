@@ -1,6 +1,6 @@
 # Warhammer Survivors - Когитатор Оружейной (Lite + Full)
 
-[Видео-демо и файлы на сайте](https://neoru-droid.github.io/games/warhammer-survivors/) · [Telegram @neoru_droid](https://t.me/neoru_droid) · [Boosty](https://boosty.to/cd_tixo)
+[Видео-демо и файлы на сайте](https://neoru-droid.github.io/games/warhammer-survivors/) · [Telegram @neoru_droid](https://t.me/neoru_droid) · [Boosty](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24)
 
 Внутриигровой помощник и сборщик билдов на русском языке для **Warhammer Survivors** (v2.1.4, Steam и GOG, билд `60192660478431275`). Оформление подстраивается под выбранную вселенную: **Warhammer 40,000** и **Warhammer Age of Sigmar**.
 
@@ -69,5 +69,6 @@
 ## Ссылки
 
 - Страница игры и видео-демо: https://neoru-droid.github.io/games/warhammer-survivors/
-- Ранний доступ Full на Boosty (14 дней, затем открыто здесь): https://boosty.to/cd_tixo
+- Ранний доступ Full на Boosty (откроется 15 декабря 2026): https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24
+- Открытый пост Lite + .CT + сохранение на Boosty: https://boosty.to/cd_tixo/posts/97e8e692-44d0-4ba6-9ccc-2c7f9003d1bf
 - Новости и фиксы под патчи в Telegram: https://t.me/neoru_droid
