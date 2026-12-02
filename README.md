@@ -1,32 +1,34 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24)
+[Русский](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/)
 
-# Warhammer Survivors - Mod Menu & Cheat Engine Table (.CT)
+# Warhammer Survivors - Armory Cogitator v1.2 (EN | RU, 0 .exe)
 
-Armory Cogitator v1.1 (40K & AoS, RU | EN switcher, live evolutions, DPS, 194 weapons, 20 Tarot), free 6-mode Combat Lite, .CT table, and save.
+In-game Armory Cogitator overlay `v1.2` for **Warhammer Survivors** (`v2.1.4`, Steam & GOG, build `60192660478431275`), plus Cheat Engine table (`.CT`) and starter `SaveData`. Zero `.exe` files, instant `RU | EN` switcher in the top bar, automatic **Warhammer 40,000** / **Age of Sigmar** themes, Steam Deck `80%` scale, `L3 + R3` gamepad support, and `Alt+0` instant reset.
 
-Interface: EN / RU
+![Armory Cogitator v1.2 for Warhammer Survivors](docs/screenshots/cover_playground.png)
 
-## Features
+## Features (v1.2)
 
-- Free Lite v1.1 (0 .exe, RU | EN): live evolution graph, DPS meter, 6 reversible combat modes (Alt+1..6: god mode, 3x XP/gold/damage, 1.5x speed, map magnet), auto-pause & save backup
-- Arsenal & Tarot (Full): spawn, level up, and remove 194 weapons and passives, 20 Tarot cards with instant search, 1-click evolution assembly, and 12 weapon slots
-- Battlefield & Collection (Full): No Cooldown (Alt+7), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, and 170 Citadel paints + .CT & starter save
+- **Evolutions & Live DPS**: real-time weapon evolution graph (shows ready chests vs missing passives/levels), 1-click evolution crafting, per-slot live DPS meter, and optional corner mini-HUD.
+- **Arsenal & Tarot**: spawn, level up, and remove 194 weapons and passives, activate 20 Emperor's Tarot / Realm Arcana cards with instant search, `40K / AoS` filters, and expand weapon slots (`6 -> 12`).
+- **Battlefield & Meta**: 7 reversible combat modes (`Alt+1..7`: Immortality, XP x3, Gold x3, Damage x3, Speed x1.5, Map Magnet, No Cooldown) with `Alt+0` reset, guaranteed evolution chest, `+1` level, map vacuum, Exterminatus, and Bad Moon.
+- **Treasury & Collection**: `+100,000` gold, `99` rerolls/skips/banishes, unlock 51 heroes, 16 stages, 20 Tarot cards, and 170 Citadel paint pots (achievements untouched).
+- **Controls & Saves**: auto-pause, fast chest skip, flash & damage number toggles, Steam Deck `1280x800` (`80%`) / `1080p` / `4K` scaling, offline `SaveData` backup/restore, `F1` / `ESC` / `L3 + R3`.
+- **Extras**: `WarhammerSurvivors_RU_v1.1.CT` (6 reversible Cheat Engine scripts) and starter `SaveData` (`600,000` gold, 51 heroes, 16 stages, 20 Tarot cards, 169 Citadel paints, 0 achievements).
 
 ## Install
 
-1. Windows (Full): close the game, extract WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip completely, and run WarhammerSurvivors-Cogitator-Setup.exe (or install-manual.bat). Open with F1 or L3 + R3 and switch RU | EN in the header.
-2. Windows (free Lite with 6 combat modes, 0 .exe): extract WarhammerSurvivors-Helper-Lite-RU-v1.1.zip and run install-manual.bat (or copy payload\files\winhttp.dll next to WarhammerSurvivors.exe).
-3. Steam Deck / Linux (Proton): run sh install-steamdeck.sh and set Steam launch options to: WINEDLLOVERRIDES="winhttp=n,b" %command%.
-4. Cheat Engine .CT & save: open WarhammerSurvivors_RU_v1.1.CT in Cheat Engine 7.5+ (WarhammerSurvivors.exe); copy starter SaveData to <Steam>\userdata\<ID>\3669620\remote\ or %LOCALAPPDATA%\GOG.com\Galaxy\Applications\59520636985326232\Storage\Shared\Files\.
-
-VirusTotal: [WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip - 8/65](https://www.virustotal.com/gui/file/13f8945aebf08577dbe75c0deef758cdf8e1c38cee1dbf7fc6be1b588750848b) · [WarhammerSurvivors-Helper-Lite-RU-v1.1.zip - 2/66](https://www.virustotal.com/gui/file/7fbeeba9c78ff3487ed922bd7d3762445e9afa59bc63a4332722501217410929) · [WarhammerSurvivors-CheatTable-RU-v1.1.zip - 0/64](https://www.virustotal.com/gui/file/0dbda875cb8513fb50a3fc49a3a80893406ae65e04995babd6ac9bcca851fa9f) · [WarhammerSurvivors-StarterSave-RU-v1.1.zip - 0/63](https://www.virustotal.com/gui/file/906f813d13f06db104a6975ca8012d711fd8008f9619f11ad49455dcb86c4390)
+1. **Windows / Vortex**: close the game, extract `WarhammerSurvivors-Cogitator-Nexus-v1.2.zip`, and copy `winhttp.dll` next to `WarhammerSurvivors.exe`. Press `F1` (or `L3 + R3` on gamepad) in-game; switch `RU | EN` in the top bar.
+2. **Steam Deck / Linux (Proton)**: extract the archive, run `sh install-steamdeck.sh`, and set Steam launch options to:
+   ```text
+   WINEDLLOVERRIDES="winhttp=n,b" %command%
+   ```
+3. **Uninstall**: delete `winhttp.dll` (and optional `WarhammerSurvivorsCogitator.ini`) from the game folder.
+4. **Cheat Engine .CT & starter save**: open `WarhammerSurvivors_RU_v1.1.CT` in Cheat Engine `7.5+` (`WarhammerSurvivors.exe`); back up your save and copy `SaveData` to `<Steam>\userdata\<ID>\3669620\remote\` or `%LOCALAPPDATA%\GOG.com\Galaxy\Applications\59520636985326232\Storage\Shared\Files\`.
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/warhammer-survivors/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,49 +36,42 @@ VirusTotal: [WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip - 8/65](https://www.v
 
 <a id="ru"></a>
 
-# Warhammer Survivors - Когитатор Оружейной (Lite + Full)
+# Warhammer Survivors - Когитатор Оружейной v1.2 (RU | EN, 0 .exe)
 
-[Видео-демо и файлы на сайте](https://neoru-droid.github.io/games/warhammer-survivors/) · [Telegram @neoru_droid](https://t.me/neoru_droid) · [Boosty](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24)
+[Страница игры и видео-демо](https://neoru-droid.github.io/games/warhammer-survivors/) · [Все проекты](https://neoru-droid.github.io/)
 
-Внутриигровой Когитатор Оружейной `v1.1` (RU | EN, мгновенный переключатель языка в шапке) для **Warhammer Survivors** (v2.1.4, Steam и GOG, билд `60192660478431275`). Оформление подстраивается под выбранную вселенную: **Warhammer 40,000** и **Warhammer Age of Sigmar**.
+Внутриигровой Когитатор Оружейной `v1.2` (`0 .exe`, встроенный переключатель языка `RU | EN` в шапке) для **Warhammer Survivors** (`v2.1.4`, Steam и GOG, билд `60192660478431275`). Оформление автоматически подстраивается под выбранную вселенную: **Warhammer 40,000** и **Warhammer Age of Sigmar**.
 
-![Когитатор Оружейной](docs/screenshots/cover_playground.png)
+## Возможности (v1.2)
 
-## Что входит в бесплатную версию (Lite v1.1)
-
-Открытая версия (`0 .exe`, 3 вкладки, встроенный переключатель языка `RU | EN`):
-
-- **6 обратимых боевых режимов (`Alt+1..6`, сброс `Alt+0`):** бессмертие, опыт x3, золото x3, урон x3, скорость героя x1.5 и магнит карты (все режимы стартуют выключенными и возвращают исходные значения при выключении).
-
-- **Эволюция и комбинации оружия:** читает текущие слоты оружия и пассивок в забеге и показывает, что готово к сундуку, а какой пассивки или уровня ещё не хватает.
-- **ДПС-метр и сводка боя:** живой урон в секунду и общий урон по каждому слоту + отключаемый мини-HUD в правом верхнем углу.
-- **Удобства:** автопауза при открытии окна, быстрый пропуск длинной анимации сундуков, быстрые переключатели вспышек экрана и цифр урона.
-- **Сохранения и экраны:** локальный бэкап и восстановление `SaveData`, автоподстройка масштаба под `1280×800` (Steam Deck), `1080p` и `4K`, поддержка геймпада (`L3 + R3`).
-
-## Что добавляет полная версия (Full)
-
-- **Арсенал и Таро:** выдача, прокачка и удаление 194 видов оружия и пассивок + активация 20 карт Таро Императора и Арканов прямо в забеге с русским поиском (`ё = е`), фильтрами `40K / AoS`, сборкой готовой эволюции в 1 клик и расширением слотов оружия (`6 -> 12`).
-- **Поле боя:** 7 боевых режимов (`Alt+1..7`) с полным сбросом (`Alt+0`), вызов сундука эволюции, повышение уровня, сбор всего опыта и монет на карте, запуск Экстерминатуса и Злой Луны.
-- **Мета-прогресс:** +100 000 золота, по 99 рероллов/пропусков/изгнаний, открытие 51 героя, 16 арен, 20 карт Таро и 169 баночек с краской Citadel без тронутых достижений.
-- В комплект также входят таблица `WarhammerSurvivors_RU_v1.1.CT` (6 обратимых скриптов для Cheat Engine, включая магнит лута и монет x5) и стартовое сохранение `SaveData` (600 000 золота, 51 герой, 16 арен, 20 Таро, 169 красок Citadel, 0 достижений).
+- **Эволюции и ДПС**: живой граф рецептов эволюций (показывает, что готово к сундуку, а какой пассивки или уровня не хватает), сборка готовой эволюции в 1 клик, живой ДПС-метр по каждому слоту и компактный мини-HUD.
+- **Арсенал и Таро**: выдача, прокачка и удаление 194 видов оружия и пассивок + активация 20 карт Таро Императора и Арканов прямо в забеге с русским поиском (`ё = е`), фильтрами `40K / AoS` и расширением слотов оружия (`6 -> 12`).
+- **Поле боя**: 7 обратимых боевых режимов (`Alt+1..7`: Бессмертие, Опыт x3, Золото x3, Урон x3, Скорость x1.5, Магнит карты, Без перезарядки) со сбросом `Alt+0`, сундук эволюции, `+1` уровень, сбор всего опыта и монет на карте, запуск Экстерминатуса и Злой Луны.
+- **Казна и Коллекция**: `+100 000` золота, по `99` рероллов/пропусков/изгнаний, открытие 51 героя, 16 арен, 20 карт Таро и 170 баночек с краской Citadel без затронутых достижений.
+- **Удобства и экраны**: автопауза при открытии окна, быстрый пропуск анимации сундуков, переключатели вспышек экрана и цифр урона, локальный бэкап и восстановление `SaveData`, автоподстройка масштаба под `1280x800` (Steam Deck `80%`), `1080p` и `4K`, геймпад (`L3 + R3`).
+- **Дополнительно в релизе**: таблица `WarhammerSurvivors_RU_v1.1.CT` (6 обратимых скриптов для Cheat Engine, включая магнит лута и монет x5) и стартовое сохранение `SaveData` (`600 000` золота, 51 герой, 16 арен, 20 Таро, 169 красок Citadel, 0 достижений).
 
 ## Скриншоты из игры
 
-| Эволюции и ДПС (Warhammer 40,000) | Арсенал и Таро на русском |
+| Эволюции и живой ДПС (Warhammer 40,000) | Каталог 194 пушек и 20 карт Таро |
 | :---: | :---: |
-| ![Эволюции и ДПС в бою](docs/screenshots/mod_01_live_dps_40k.png) | ![Арсенал и Таро на русском](docs/screenshots/mod_02_arsenal_tarot.png) |
+| ![Эволюции и живой ДПС в бою 40K](docs/screenshots/mod_01_live_dps_40k.png) | ![Каталог оружия и карт Таро на русском](docs/screenshots/mod_02_arsenal_tarot.png) |
 
-| Поле боя и Прогресс | Таблица Cheat Engine (6 скриптов) |
+| Боевые режимы, события арены и мета-прогресс | Автотема Age of Sigmar |
 | :---: | :---: |
-| ![Поле боя и Прогресс](docs/screenshots/mod_03_battlefield_meta.png) | ![Таблица Cheat Engine](docs/screenshots/ce_live.png) |
+| ![Боевые режимы и мета-прогресс](docs/screenshots/mod_03_battlefield_meta.png) | ![Интерфейс в стиле Age of Sigmar](docs/screenshots/mod_04_aos_theme.png) |
+
+| Настройки масштаба и бэкап SaveData | Таблица Cheat Engine (6 скриптов) |
+| :---: | :---: |
+| ![Настройки масштаба и локальный бэкап сохранения](docs/screenshots/mod_05_settings_save.png) | ![Таблица Cheat Engine для Warhammer Survivors](docs/screenshots/ce_live.png) |
 
 ## Установка
 
 ### Windows
 
 1. Закрой игру.
-2. Распакуй архив целиком в отдельную папку и запусти `WarhammerSurvivors-Cogitator-Setup.exe` (для Full) или `install-manual.bat` (для Lite / ручной установки). Либо скопируй `payload\files\winhttp.dll` в папку с `WarhammerSurvivors.exe`.
-3. В игре нажми `F1` (или `L3 + R3` на геймпаде), `ESC` закрывает окно.
+2. Распакуй `WarhammerSurvivors-Cogitator-Nexus-v1.2.zip` и скопируй `winhttp.dll` в папку с `WarhammerSurvivors.exe`.
+3. В игре нажми `F1` (или `L3 + R3` на геймпаде), `ESC` закрывает окно, `Alt+0` сбрасывает активные режимы.
 
 ### Steam Deck / Linux (Proton)
 
@@ -88,25 +83,17 @@ VirusTotal: [WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip - 8/65](https://www.v
 
 ### Таблица .CT и стартовое сохранение
 
-- **Таблица Cheat Engine:** открой `WarhammerSurvivors_RU_v1.1.CT` в Cheat Engine 7.5+, выбери процесс `WarhammerSurvivors.exe` и включай нужные строки по одной (опыт x3, золото x3, скорость героя x1.5, ослабление и замедление врагов, магнит лута и монет x5).
-- **Стартовое сохранение:** сделай копию своего `SaveData` и замени файл в `<Steam>\userdata\<ID>\3669620\remote\` (Steam) или `%LOCALAPPDATA%\GOG.com\Galaxy\Applications\59520636985326232\Storage\Shared\Files\` (GOG Galaxy).
+- **Таблица Cheat Engine**: открой `WarhammerSurvivors_RU_v1.1.CT` в Cheat Engine `7.5+`, выбери процесс `WarhammerSurvivors.exe` и включай нужные строки по одной (опыт x3, золото x3, скорость героя x1.5, ослабление и замедление врагов, магнит лута и монет x5).
+- **Стартовое сохранение**: сделай копию своего `SaveData` и замени файл в `<Steam>\userdata\<ID>\3669620\remote\` (Steam) или `%LOCALAPPDATA%\GOG.com\Galaxy\Applications\59520636985326232\Storage\Shared\Files\` (GOG Galaxy).
 
 ### Удаление
 
-Запусти установщик снова и выбери удаление (или просто удали `winhttp.dll` из папки с игрой).
+Удали `winhttp.dll` (и при желании `WarhammerSurvivorsCogitator.ini`) из папки с игрой.
 
 ## Проверка VirusTotal
 
 | Файл | Результат | Отчёт |
 | :--- | :---: | :--- |
-| `WarhammerSurvivors-Helper-Lite-RU-v1.1.zip` | 2 / 66 | [Открыть](https://www.virustotal.com/gui/file/7fbeeba9c78ff3487ed922bd7d3762445e9afa59bc63a4332722501217410929) |
-| `WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip` | 8 / 65 | [Открыть](https://www.virustotal.com/gui/file/13f8945aebf08577dbe75c0deef758cdf8e1c38cee1dbf7fc6be1b588750848b) |
+| `WarhammerSurvivors-Cogitator-Nexus-v1.2.zip` | 1 / 66 | [Открыть](https://www.virustotal.com/gui/file/9948e16dff906873ec0b6d7d394eeefb9660eb6b1faf10f75d1e1fabf200378e) |
 | `WarhammerSurvivors-CheatTable-RU-v1.1.zip` | 0 / 64 | [Открыть](https://www.virustotal.com/gui/file/0dbda875cb8513fb50a3fc49a3a80893406ae65e04995babd6ac9bcca851fa9f) |
-| `WarhammerSurvivors-StarterSave-RU-v1.1.zip` | 0 / 63 | [Открыть](https://www.virustotal.com/gui/file/906f813d13f06db104a6975ca8012d711fd8008f9619f11ad49455dcb86c4390) |
-
-## Ссылки
-
-- Страница игры и видео-демо: https://neoru-droid.github.io/games/warhammer-survivors/
-- Ранний доступ Full на Boosty (откроется 15 декабря 2026): https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24
-- Открытый пост Lite + .CT + сохранение на Boosty: https://boosty.to/cd_tixo/posts/97e8e692-44d0-4ba6-9ccc-2c7f9003d1bf
-- Новости и фиксы под патчи в Telegram: https://t.me/neoru_droid
+| Стартовое сохранение (`SaveData`) | 0 / 63 | [Открыть](https://www.virustotal.com/gui/file/906f813d13f06db104a6975ca8012d711fd8008f9619f11ad49455dcb86c4390) |
