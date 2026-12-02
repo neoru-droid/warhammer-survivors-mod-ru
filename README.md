@@ -1,3 +1,39 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24)
+
+# Warhammer Survivors - Mod Menu & Cheat Engine Table (.CT)
+
+Armory Cogitator mod menu (40K & AoS, live evolutions, DPS meter, 194 weapons, 20 Tarot, 170 Citadel paints), free Lite helper, .CT table, and save.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Evolutions & DPS (included in free Lite): live weapon evolution graph, per-slot DPS meter, auto-pause, chest skip, SaveData backup, and 40K / AoS auto-theme
+- Arsenal & Tarot (Full): spawn, level up, and remove 194 weapons and passives, 20 Tarot cards with instant search, 1-click evolution assembly, and 12 slots
+- Battlefield & Collection: 7 combat toggles (Alt+1..7 / Alt+0), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, and 169 Citadel paints + .CT & save
+
+## Install
+
+1. Windows (Full): close the game, extract WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip completely, and run WarhammerSurvivors-Cogitator-Setup.exe (or install-manual.bat). Open the menu in-game with F1 or L3 + R3.
+2. Windows (free cheat-free Lite helper): extract WarhammerSurvivors-Helper-Lite-RU-v1.0.zip and run install-manual.bat (or copy payload\files\winhttp.dll next to WarhammerSurvivors.exe).
+3. Steam Deck / Linux (Proton): run sh install-steamdeck.sh and set Steam launch options to: WINEDLLOVERRIDES="winhttp=n,b" %command%.
+4. Cheat Engine .CT & save: open WarhammerSurvivors_RU_v1.0.CT in Cheat Engine 7.5+ (WarhammerSurvivors.exe); copy starter SaveData to <Steam>\userdata\<ID>\3669620\remote\ or %LOCALAPPDATA%\GOG.com\Galaxy\Applications\59520636985326232\Storage\Shared\Files\.
+
+VirusTotal: [WarhammerSurvivors-Helper-Lite-RU-v1.0.zip - 2/67](https://www.virustotal.com/gui/file/5c3d118232cee2183797214de1d43704aaff591e235ba87787806f7d4b4a59a6) · [WarhammerSurvivors-StarterSave-RU-v1.0.zip - 0/63](https://www.virustotal.com/gui/file/84299961601ad6f7a989508d0b13b4bf9980c72929e1818ca3b6f3b3397a3b05) · [WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip - 3/65](https://www.virustotal.com/gui/file/4bb8788dd5cd670d732c6084cfed183aea2e5ee406671a69dbc3e8d8bbf72100) · [WarhammerSurvivors-CheatTable-RU-v1.1.zip - 0/63](https://www.virustotal.com/gui/file/ed00801303c4a4f797fe5ca80c6708e6813a3b0245dbf87263887554ca73c18a)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/warhammer-survivors/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Warhammer Survivors - Когитатор Оружейной (Lite + Full)
 
 [Видео-демо и файлы на сайте](https://neoru-droid.github.io/games/warhammer-survivors/) · [Telegram @neoru_droid](https://t.me/neoru_droid) · [Boosty](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24)
