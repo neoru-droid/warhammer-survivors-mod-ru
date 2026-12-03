@@ -1,13 +1,13 @@
 <!-- NEORU_EN_START -->
 [Русский](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/)
 
-# Warhammer Survivors - Armory Cogitator v1.2 (EN | RU, 0 .exe)
+# Warhammer Survivors - Armory Cogitator v1.3 (EN | RU, 0 .exe)
 
-In-game Armory Cogitator overlay `v1.2` for **Warhammer Survivors** (`v2.1.4`, Steam & GOG, build `60192660478431275`), plus Cheat Engine table (`.CT`) and starter `SaveData`. Zero `.exe` files, instant `RU | EN` switcher in the top bar, automatic **Warhammer 40,000** / **Age of Sigmar** themes, Steam Deck `80%` scale, `L3 + R3` gamepad support, and `Alt+0` instant reset.
+In-game Armory Cogitator overlay `v1.3` for **Warhammer Survivors** (`v2.1.4`, Steam & GOG, build `60192660478431275`), plus Cheat Engine table (`.CT`) and starter `SaveData`. Zero `.exe` files, instant `RU | EN` switcher in the top bar, automatic **Warhammer 40,000** / **Age of Sigmar** themes, Steam Deck `80%` scale, `L3 + R3` gamepad support, and `Alt+0` instant reset.
 
-![Armory Cogitator v1.2 for Warhammer Survivors](docs/screenshots/cover_playground.png)
+![Armory Cogitator v1.3 for Warhammer Survivors](docs/screenshots/cover_playground.png)
 
-## Features (v1.2)
+## Features (v1.3)
 
 - **Evolutions & Live DPS**: real-time weapon evolution graph (shows ready chests vs missing passives/levels), 1-click evolution crafting, per-slot live DPS meter, and optional corner mini-HUD.
 - **Arsenal & Tarot**: spawn, level up, and remove 194 weapons and passives, activate 20 Emperor's Tarot / Realm Arcana cards with instant search, `40K / AoS` filters, and expand weapon slots (`6 -> 12`).
@@ -18,7 +18,7 @@ In-game Armory Cogitator overlay `v1.2` for **Warhammer Survivors** (`v2.1.4`, S
 
 ## Install
 
-1. **Windows / Vortex**: close the game, extract `WarhammerSurvivors-Cogitator-Nexus-v1.2.zip`, and copy `winhttp.dll` next to `WarhammerSurvivors.exe`. Press `F1` (or `L3 + R3` on gamepad) in-game; switch `RU | EN` in the top bar.
+1. **Windows / Vortex**: close the game, extract `WarhammerSurvivors-Cogitator-v1.3.zip`, and copy `winhttp.dll` next to `WarhammerSurvivors.exe`. Press `F1` (or `L3 + R3` on gamepad) in-game; switch `RU | EN` in the top bar.
 2. **Steam Deck / Linux (Proton)**: extract the archive, run `sh install-steamdeck.sh`, and set Steam launch options to:
    ```text
    WINEDLLOVERRIDES="winhttp=n,b" %command%
@@ -36,13 +36,13 @@ In-game Armory Cogitator overlay `v1.2` for **Warhammer Survivors** (`v2.1.4`, S
 
 <a id="ru"></a>
 
-# Warhammer Survivors - Когитатор Оружейной v1.2 (RU | EN, 0 .exe)
+# Warhammer Survivors - Когитатор Оружейной v1.3 (RU | EN, 0 .exe)
 
 [Страница игры и видео-демо](https://neoru-droid.github.io/games/warhammer-survivors/) · [Все проекты](https://neoru-droid.github.io/)
 
-Внутриигровой Когитатор Оружейной `v1.2` (`0 .exe`, встроенный переключатель языка `RU | EN` в шапке) для **Warhammer Survivors** (`v2.1.4`, Steam и GOG, билд `60192660478431275`). Оформление автоматически подстраивается под выбранную вселенную: **Warhammer 40,000** и **Warhammer Age of Sigmar**.
+Внутриигровой Когитатор Оружейной `v1.3` (`0 .exe`, встроенный переключатель языка `RU | EN` в шапке) для **Warhammer Survivors** (`v2.1.4`, Steam и GOG, билд `60192660478431275`). Оформление автоматически подстраивается под выбранную вселенную: **Warhammer 40,000** и **Warhammer Age of Sigmar**.
 
-## Возможности (v1.2)
+## Возможности (v1.3)
 
 - **Эволюции и ДПС**: живой граф рецептов эволюций (показывает, что готово к сундуку, а какой пассивки или уровня не хватает), сборка готовой эволюции в 1 клик, живой ДПС-метр по каждому слоту и компактный мини-HUD.
 - **Арсенал и Таро**: выдача, прокачка и удаление 194 видов оружия и пассивок + активация 20 карт Таро Императора и Арканов прямо в забеге с русским поиском (`ё = е`), фильтрами `40K / AoS` и расширением слотов оружия (`6 -> 12`).
@@ -70,7 +70,7 @@ In-game Armory Cogitator overlay `v1.2` for **Warhammer Survivors** (`v2.1.4`, S
 ### Windows
 
 1. Закрой игру.
-2. Распакуй `WarhammerSurvivors-Cogitator-Nexus-v1.2.zip` и скопируй `winhttp.dll` в папку с `WarhammerSurvivors.exe`.
+2. Распакуй `WarhammerSurvivors-Cogitator-v1.3.zip` и скопируй `winhttp.dll` в папку с `WarhammerSurvivors.exe`.
 3. В игре нажми `F1` (или `L3 + R3` на геймпаде), `ESC` закрывает окно, `Alt+0` сбрасывает активные режимы.
 
 ### Steam Deck / Linux (Proton)
@@ -94,6 +94,6 @@ In-game Armory Cogitator overlay `v1.2` for **Warhammer Survivors** (`v2.1.4`, S
 
 | Файл | Результат | Отчёт |
 | :--- | :---: | :--- |
-| `WarhammerSurvivors-Cogitator-Nexus-v1.2.zip` | 1 / 66 | [Открыть](https://www.virustotal.com/gui/file/9948e16dff906873ec0b6d7d394eeefb9660eb6b1faf10f75d1e1fabf200378e) |
+| `WarhammerSurvivors-Cogitator-v1.3.zip` | 0 / 67 | [Открыть](https://www.virustotal.com/gui/file/b3fc53bea7df42972dde44089aca7824cc3d61cba4a8a80d636845a9fba43bb3) |
 | `WarhammerSurvivors-CheatTable-RU-v1.1.zip` | 0 / 64 | [Открыть](https://www.virustotal.com/gui/file/0dbda875cb8513fb50a3fc49a3a80893406ae65e04995babd6ac9bcca851fa9f) |
 | Стартовое сохранение (`SaveData`) | 0 / 63 | [Открыть](https://www.virustotal.com/gui/file/906f813d13f06db104a6975ca8012d711fd8008f9619f11ad49455dcb86c4390) |
