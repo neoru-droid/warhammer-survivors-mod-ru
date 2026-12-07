@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/)
 
 # Warhammer Survivors - Armory Cogitator v1.3 (EN | RU, 0 .exe)
 
@@ -34,7 +34,7 @@ In-game Armory Cogitator overlay `v1.3` for **Warhammer Survivors** (`v2.1.4`, S
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Warhammer Survivors - Когитатор Оружейной v1.3 (RU | EN, 0 .exe)
 
