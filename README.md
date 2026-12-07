@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
 [Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/)
 
-# Warhammer Survivors - Armory Cogitator v1.3 (EN | RU, 0 .exe)
+# Warhammer Survivors - Armory Cogitator v1.3 [EN / RU]
 
-In-game Armory Cogitator overlay `v1.3` for **Warhammer Survivors** (`v2.1.4`, Steam & GOG, build `60192660478431275`), plus Cheat Engine table (`.CT`) and starter `SaveData`. Zero `.exe` files, instant `RU | EN` switcher in the top bar, automatic **Warhammer 40,000** / **Age of Sigmar** themes, Steam Deck `80%` scale, `L3 + R3` gamepad support, and `Alt+0` instant reset.
+In-game Armory Cogitator overlay `v1.3` for **Warhammer Survivors** (`v2.1.4`, Steam & GOG, build `60192660478431275`), plus Cheat Engine table (`.CT`) and starter `SaveData`. Instant `EN / RU` switcher in the top bar, automatic **Warhammer 40,000** / **Age of Sigmar** themes, Steam Deck `80%` scale, `L3 + R3` gamepad support, and `Alt+0` instant reset.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/warhammer-survivors-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24)
 
 ![Armory Cogitator v1.3 for Warhammer Survivors](docs/screenshots/cover_playground.png)
 
@@ -18,7 +22,7 @@ In-game Armory Cogitator overlay `v1.3` for **Warhammer Survivors** (`v2.1.4`, S
 
 ## Install
 
-1. **Windows / Vortex**: close the game, extract `WarhammerSurvivors-Cogitator-v1.3.zip`, and copy `winhttp.dll` next to `WarhammerSurvivors.exe`. Press `F1` (or `L3 + R3` on gamepad) in-game; switch `RU | EN` in the top bar.
+1. **Windows / Vortex**: close the game, extract `WarhammerSurvivors-Cogitator-v1.3.zip`, and copy `winhttp.dll` next to `WarhammerSurvivors.exe`. Press `F1` (or `L3 + R3` on gamepad) in-game; switch `EN / RU` in the top bar.
 2. **Steam Deck / Linux (Proton)**: extract the archive, run `sh install-steamdeck.sh`, and set Steam launch options to:
    ```text
    WINEDLLOVERRIDES="winhttp=n,b" %command%
@@ -36,11 +40,13 @@ In-game Armory Cogitator overlay `v1.3` for **Warhammer Survivors** (`v2.1.4`, S
 
 <a id="user-content-ru"></a>
 
-# Warhammer Survivors - Когитатор Оружейной v1.3 (RU | EN, 0 .exe)
+# Warhammer Survivors - Когитатор Оружейной v1.3 [EN / RU]
 
-[Страница игры и видео-демо](https://neoru-droid.github.io/games/warhammer-survivors/) · [Все проекты](https://neoru-droid.github.io/)
+Внутриигровой Когитатор Оружейной `v1.3` (встроенный переключатель языка `EN / RU` в шапке) для **Warhammer Survivors** (`v2.1.4`, Steam и GOG, билд `60192660478431275`). Оформление автоматически подстраивается под выбранную вселенную: **Warhammer 40,000** и **Warhammer Age of Sigmar**.
 
-Внутриигровой Когитатор Оружейной `v1.3` (`0 .exe`, встроенный переключатель языка `RU | EN` в шапке) для **Warhammer Survivors** (`v2.1.4`, Steam и GOG, билд `60192660478431275`). Оформление автоматически подстраивается под выбранную вселенную: **Warhammer 40,000** и **Warhammer Age of Sigmar**.
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/warhammer-survivors/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/warhammer-survivors-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Возможности (v1.3)
 
