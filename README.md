@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/warhammer-survivors/)
 
 # Warhammer Survivors - Armory Cogitator v1.3 [EN / RU]
 
 In-game Armory Cogitator overlay `v1.3` for **Warhammer Survivors** (`v2.1.4`, Steam & GOG, build `60192660478431275`), plus Cheat Engine table (`.CT`) and starter `SaveData`. Instant `EN / RU` switcher in the top bar, automatic **Warhammer 40,000** / **Age of Sigmar** themes, Steam Deck `80%` scale, `L3 + R3` gamepad support, and `Alt+0` instant reset.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/warhammer-survivors/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/warhammer-survivors/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/warhammer-survivors-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24)
 
@@ -32,8 +32,8 @@ Mirror: [GitHub Releases](https://github.com/neoru-droid/warhammer-survivors-mod
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/warhammer-survivors/)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [English Showcase (demo & screenshots)](https://neoru-droid.com/en/games/warhammer-survivors/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -44,7 +44,7 @@ Mirror: [GitHub Releases](https://github.com/neoru-droid/warhammer-survivors-mod
 
 Внутриигровой Когитатор Оружейной `v1.3` (встроенный переключатель языка `EN / RU` в шапке) для **Warhammer Survivors** (`v2.1.4`, Steam и GOG, билд `60192660478431275`). Оформление автоматически подстраивается под выбранную вселенную: **Warhammer 40,000** и **Warhammer Age of Sigmar**.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/warhammer-survivors/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/warhammer-survivors/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/warhammer-survivors-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
